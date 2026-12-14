@@ -1,8 +1,7 @@
-# Padronização de extratos para apoio à caixa financeira
+# Padronização de extratos para apoio ao fluxo de caixa financeira
 
-Desenvolvi esta rotina para organizar os extratos usados na conferência de recebimentos. Cada banco apresenta datas, históricos e valores de uma forma diferente. O [script em Python](extratos.py) reúne as movimentações em **um único arquivo Excel, com uma aba por origem**, para facilitar a consulta durante a baixa.
-
-A equipe usa o consolidado para conferir os lançamentos. A baixa dos títulos continua a cargo da equipe.
+Desenvolvi esta rotina para organizar os extratos usados no fluxo de caixa. Cada banco apresenta datas, históricos e valores de uma forma diferente. O [script em Python](extratos.py) reúne as movimentações em **um único arquivo Excel, com uma aba por origem**, para facilitar na organização do fluxo de caixa.
+A equipe usa o consolidado para conferir os lançamentos.
 
 ## Tratamento por origem
 
@@ -15,9 +14,6 @@ A equipe usa o consolidado para conferir os lançamentos. A baixa dos títulos c
 
 A tabela DE-PARA relaciona os históricos a descrições e classificações. O openpyxl aplica a formatação ao arquivo final.
 
-## Execução
-
-Crie a pasta `Extratos` ao lado do script e inclua os arquivos nos formatos esperados pelo código. A planilha `base_depara.xlsx` usa as colunas A–B para Itaú, E–F para Santander, I–K para BB e N–O para USD. Os dados bancários e a tabela interna não estão publicados.
 
 ```bash
 python -m pip install -r requirements.txt
