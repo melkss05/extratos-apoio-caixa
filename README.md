@@ -1,4 +1,4 @@
-# Padronização de extratos para apoio à baixa financeira
+# Padronização de extratos para apoio à caixa financeira
 
 Desenvolvi esta rotina para organizar os extratos usados na conferência de recebimentos. Cada banco apresenta datas, históricos e valores de uma forma diferente. O [script em Python](extratos.py) reúne as movimentações em **um único arquivo Excel, com uma aba por origem**, para facilitar a consulta durante a baixa.
 
